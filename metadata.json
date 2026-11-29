@@ -1,0 +1,6 @@
+{
+  "name": "DineFlow POS",
+  "description": "Restaurant QR ordering, owner live counter control, kitchen tablet display with Bluetooth thermal KOT printing, dynamic UPI QR payments, and customizable business setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
